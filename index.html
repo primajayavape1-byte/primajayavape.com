@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prima Jaya Vape - Toko Vape Jakarta Utara | Liquid, Pod, Mod Original</title>
+<meta name="description" content="Prima Jaya Vape - Toko Online Vape Jakarta Utara. Liquid, Pod, Mod, Koil Original. Order via WA dengan Resi Otomatis.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{background:linear-gradient(180deg,#e0f2fe,#fff 40%,#fefce8);color:#0f172a;min-height:100vh}
+a{text-decoration:none}
+.glass{background:rgba(255,255,255,.65);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.8);box-shadow:0 8px 30px rgba(14,165,233,.12),inset 0 1px 0 rgba(255,255,255,.9);border-radius:22px}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.75);backdrop-filter:blur(18px);border-bottom:1px solid rgba(186,230,253,.8);padding:12px 14px;display:flex;align-items:center;gap:12px}
+.burger{width:42px;height:42px;border-radius:14px;border:1px solid #bae6fd;background:rgba(255,255,255,.9);font-size:20px;cursor:pointer}
+.logo{font-weight:900;font-size:19px;color:#0369a1;line-height:1}.logo span{color:#ca8a04}.logo small{font-size:10px;color:#64748b;font-weight:600}
+.btn-wa{background:linear-gradient(135deg,#22c55e,#16a34a);color:#fff;padding:10px 14px;border-radius:99px;font-weight:800;font-size:12px;margin-left:auto}
+.drawer{position:fixed;top:0;left:-290px;width:280px;height:100%;background:rgba(255,255,255,.92);backdrop-filter:blur(20px);z-index:100;transition:.3s;padding:18px;border-right:1px solid #fde68a}
+.drawer.open{left:0}.drawer h3{color:#0369a1;font-size:18px}.drawer h3 span{color:#ca8a04}
+.drawer a,.drawer button{display:block;width:100%;text-align:left;background:#fff;border:1px solid #e0f2fe;padding:13px;border-radius:14px;margin-top:10px;font-weight:700;color:#0c4a6e;cursor:pointer;font-size:14px}
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.35);display:none;z-index:90}.overlay.show{display:block}
+.hero{margin:14px;padding:22px 18px;text-align:center;background:linear-gradient(135deg,rgba(224,242,254,.85),rgba(255,255,255,.7),rgba(254,252,232,.85));border:1px solid rgba(255,255,255,.9)}
+.hero h1{font-size:30px;line-height:1.05}.hero h1 em{color:#ca8a04;font-style:normal}
+.hero p{font-size:13px;color:#475569;margin:10px 0 16px}
+.btn-gold{background:linear-gradient(135deg,#fde68a,#d4af37);color:#422006;padding:13px 20px;border-radius:99px;font-weight:900;display:inline-block;border:none;cursor:pointer}
+.wrap{max-width:520px;margin:auto;padding:0 14px 90px}
+.sec{font-weight:900;margin:20px 0 10px;color:#0c4a6e;display:flex;justify-content:space-between;align-items:center}
+.chip{font-size:11px;background:#fefce8;border:1px solid #fde68a;padding:5px 10px;border-radius:99px;color:#92400e;font-weight:700}
+.filter{display:flex;gap:8px;overflow:auto;padding-bottom:6px}.filter button{white-space:nowrap;padding:9px 14px;border-radius:99px;border:1px solid #bae6fd;background:rgba(255,255,255,.8);font-weight:700;cursor:pointer}.filter button.on{background:#0ea5e9;color:#fff}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{padding:0;overflow:hidden}
+.card-img{height:110px;background:linear-gradient(135deg,#e0f2fe,#fefce8);display:flex;align-items:center;justify-content:center;font-size:46px;position:relative}
+.card-img b{position:absolute;top:8px;left:8px;background:rgba(255,255,255,.9);color:#0369a1;font-size:9px;padding:4px 8px;border-radius:99px}
+.stock-badge{position:absolute;top:8px;right:8px;font-size:9px;padding:4px 8px;border-radius:99px;font-weight:800}.ok{background:#dcfce7;color:#166534}.habis{background:#fee2e2;color:#991b1b}
+.card-body{padding:12px}.card-body h3{font-size:13px;line-height:1.3;min-height:34px}
+.sku{font-size:10px;color:#0369a1;background:#e0f2fe;display:inline-block;padding:3px 7px;border-radius:99px;font-weight:800;margin:6px 0}
+.cat{font-size:11px;color:#64748b}.price{color:#b45309;font-weight:900;font-size:16px;margin:4px 0}
+select,input,textarea{width:100%;padding:12px;border-radius:12px;border:1.5px solid #e0f2fe;background:#f8fafc;font-size:14px;outline:none;margin-top:6px}
+.btn-order{background:linear-gradient(135deg,#38bdf8,#0ea5e9);color:#fff;border:none;width:100%;padding:11px;border-radius:12px;font-weight:800;cursor:pointer;margin-top:8px}
+.btn-admin{background:#0c4a6e;color:#fff;border:none;width:100%;padding:12px;border-radius:12px;font-weight:800;cursor:pointer;margin-top:10px}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;align-items:flex-end;justify-content:center;z-index:200}.modal.show{display:flex}
+.modal-box{background:rgba(255,255,255,.95);width:100%;max-width:520px;border-radius:26px 26px 0 0;padding:20px;max-height:88vh;overflow:auto}
+.modal-box h2{font-size:18px;color:#0c4a6e}.close{float:right;border:none;background:#f1f5f9;width:32px;height:32px;border-radius:99px;cursor:pointer}
+.opt{display:flex;gap:8px;margin-top:8px}.opt button{flex:1;padding:12px;border-radius:14px;border:1.5px solid #bae6fd;background:#fff;font-weight:800;cursor:pointer}.opt button.on{background:#0ea5e9;color:#fff}
+.resi{background:#0f172a;color:#e2e8f0;border-radius:16px;padding:14px;font-family:monospace;font-size:12px;line-height:1.6;white-space:pre-wrap;margin-top:10px}
+footer{text-align:center;color:#94a3b8;font-size:11px;padding:20px;line-height:1.6}
+.float{position:fixed;bottom:18px;right:18px;background:#22c55e;color:#fff;padding:13px 18px;border-radius:99px;font-weight:800;z-index:99}
+.admin-row{border:1px solid #e0f2fe;border-radius:14px;padding:10px;margin-top:10px;background:#fff}
+</style>
+</head>
+<body>
+<div class="overlay" id="overlay" onclick="toggleMenu(false)"></div>
+<div class="drawer" id="drawer">
+<h3>PRIMA JAYA <span>VAPE</span></h3><p style="font-size:11px;color:#64748b;margin-top:4px">Toko Online • Jakarta Utara</p>
+<button onclick="filterCat('Semua');toggleMenu(false)">🏠 Semua Produk</button>
+<button onclick="filterCat('Liquid');toggleMenu(false)">💨 Liquid</button>
+<button onclick="filterCat('Pod');toggleMenu(false)">🔋 Pod / Device</button>
+<button onclick="filterCat('Mod');toggleMenu(false)">🔥 Mod</button>
+<button onclick="filterCat('Koil');toggleMenu(false)">🌀 Koil / Cartridge</button>
+<button onclick="showInfo()">📍 Tentang & Lokasi</button>
+<button onclick="openAdmin()">🔐 Panel Admin</button>
+<button onclick="toggleMenu(false)" style="background:#fefce8;border-color:#fde68a">✕ Tutup Menu</button>
+<p style="font-size:11px;color:#94a3b8;margin-top:14px">WA: 0895-4055-31847<br>Buka 09.00 - 22.00 WIB<br>Khusus 21+</p>
+</div>
+<header><button class="burger" onclick="toggleMenu(true)">☰</button><div class="logo">PRIMA JAYA <span>VAPE</span><br><small>TASIKMALAYA • JAKARTA UTARA</small></div><a class="btn-wa" href="https://wa.me/62895405531847?text=Halo%20Prima%20Jaya%20Vape">💬 Chat WA</a></header>
+<div class="hero glass"><h1>VAPE <em>PREMIUM</em><br>RASA JUARA.</h1><p>100% Original • Garansi Toko • Resi WA Otomatis • Pilih Antar / Jemput.</p><button class="btn-gold" onclick="document.getElementById('katalog').scrollIntoView({behavior:'smooth'})">🛒 LIHAT KATALOG →</button><div style="display:flex;gap:8px;justify-content:center;margin-top:14px;flex-wrap:wrap"><span class="chip">✅ 100% ORIGINAL</span><span class="chip">🚀 ANTAR / JEMPUT</span><span class="chip">⭐ 4.9 RATING</span></div></div>
+<div class="wrap">
+<div class="sec" id="katalog"><span>🔥 KATALOG BEST SELLER</span><span class="chip" id="jml">0 Produk</span></div>
+<div class="filter"><button class="on" onclick="filterCat('Semua',this)">Semua</button><button onclick="filterCat('Liquid',this)">Liquid</button><button onclick="filterCat('Pod',this)">Pod</button><button onclick="filterCat('Mod',this)">Mod</button><button onclick="filterCat('Koil',this)">Koil</button></div>
+<div class="grid" id="list"></div>
+<div class="sec">✅ KENAPA PRIMA JAYA VAPE?</div>
+<div class="glass" style="padding:16px"><div style="display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #f1f5f9;font-size:13px"><b>Dijamin Original</b><span>Garansi Toko</span></div><div style="display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #f1f5f9;font-size:13px"><b>Resi Otomatis</b><span>SKU Jelas</span></div><div style="display:flex;justify-content:space-between;padding:9px 0;font-size:13px"><b>Antar / Jemput</b><span>Pilih Sendiri</span></div></div>
+<div class="sec">📍 TOKO VAPE JAKARTA UTARA</div>
+<div class="glass" style="padding:18px;text-align:center;margin-top:12px"><h2>PRIMA JAYA VAPE</h2><p style="font-size:13px;color:#64748b;margin-top:6px">Jakarta Utara<br>Buka Setiap Hari: 09.00 - 22.00 WIB<br>WA: 0895-4055-31847</p><a href="https://wa.me/62895405531847" style="display:inline-block;margin-top:10px;background:#0c4a6e;color:#fff;padding:12px 20px;border-radius:99px;font-weight:800">💬 CHAT WHATSAPP</a></div>
+</div>
+<div class="modal" id="orderModal"><div class="modal-box"><button class="close" onclick="closeModal('orderModal')">✕</button><h2 id="orderTitle">Pesan Produk</h2><p id="orderSKU" style="font-size:12px;color:#0369a1;font-weight:700;margin-top:4px"></p>
+<label style="font-size:12px;font-weight:700">Varian</label><select id="oVarian"></select>
+<label style="font-size:12px;font-weight:700">Jumlah</label><input id="oQty" type="number" value="1" min="1">
+<label style="font-size:12px;font-weight:700">Nama Kamu</label><input id="oNama" placeholder="Contoh: Budi">
+<label style="font-size:12px;font-weight:700">Mau Diantar / Jemput?</label><div class="opt"><button onclick="setMetode('DIANTAR',this)">🛵 DIANTAR</button><button onclick="setMetode('JEMPUT',this)">🏪 JEMPUT</button></div>
+<div id="alamatBox" style="display:none"><label style="font-size:12px;font-weight:700">Alamat Lengkap</label><textarea id="oAlamat" placeholder="Nama jalan, patokan, no HP"></textarea></div>
+<label style="font-size:12px;font-weight:700">Catatan</label><input id="oNote" placeholder="Contoh: Bungkus rapi ya">
+<button class="btn-gold" style="width:100%;margin-top:14px;padding:14px;border-radius:14px;border:none;font-weight:900;cursor:pointer" onclick="buatResi()">🧾 BUAT RESI & KIRIM KE WA →</button>
+<div id="resiBox" style="display:none"><div class="resi" id="resiText"></div><a id="resiWA" target="_blank" style="display:block;text-align:center;background:#22c55e;color:#fff;padding:14px;border-radius:14px;font-weight:900;margin-top:10px">💬 KIRIM RESI INI KE WA KASIR</a></div>
+</div></div>
+<div class="modal" id="adminModal"><div class="modal-box"><button class="close" onclick="closeModal('adminModal')">✕</button><h2>🔐 Panel Admin</h2>
+<div id="adminLogin"><label>PIN Admin</label><input id="pinInput" type="password" placeholder="1234"><button class="btn-admin" onclick="loginAdmin()">MASUK ADMIN</button><p style="font-size:11px;color:#64748b;margin-top:8px">PIN awal: 1234 - Bisa diganti dari dalam Panel Admin.</p></div>
+<div id="adminPanel" style="display:none">
+<label>Nama Toko</label><input id="aNama" value="Prima Jaya Vape">
+<label>No WA (628xxx)</label><input id="aWA" value="62895405531847">
+<button class="btn-admin" onclick="saveToko()">💾 SIMPAN PENGATURAN TOKO</button>
+<div style="background:#fefce8;border:1px solid #fde68a;border-radius:14px;padding:12px;margin-top:12px"><b style="font-size:13px">🔑 Ganti PIN Admin</b><p style="font-size:11px;color:#64748b">PIN sekarang: <span id="pinShow">1234</span></p><input id="pinBaru" type="password" placeholder="PIN baru, misal 7788"><button onclick="gantiPIN()" style="width:100%;padding:11px;border-radius:12px;border:none;background:linear-gradient(135deg,#fde68a,#d4af37);font-weight:900;cursor:pointer;margin-top:8px">🔄 GANTI PIN SEKARANG</button></div>
+<hr style="margin:16px 0;border:none;border-top:1px solid #e2e8f0">
+<h3 style="font-size:15px">+ Tambah / Edit Produk</h3>
+<label>Nama Produk</label><input id="pNama" placeholder="Liquid Mango Ice 30ml">
+<label>SKU</label><input id="pSKU" placeholder="PJV-LIQ-001">
+<label>Harga (Rp)</label><input id="pHarga" type="number" placeholder="85000">
+<label>Stok</label><input id="pStok" type="number" placeholder="10">
+<label>Kategori</label><select id="pKat"><option>Liquid</option><option>Pod</option><option>Mod</option><option>Koil</option><option>Aksesoris</option></select>
+<label>Varian (pisah koma)</label><input id="pVarian" placeholder="Ice 30ml, Non Ice 30ml">
+<label>Foto (Emoji / Link)</label><input id="pFoto" placeholder="💨 atau https://...jpg">
+<label>Deskripsi</label><input id="pDesc" placeholder="Dingin, manis, nampol">
+<button class="btn-gold" style="width:100%;padding:12px;border-radius:12px;border:none;font-weight:900;cursor:pointer;margin-top:10px" onclick="tambahProduk()">+ TAMBAH PRODUK</button>
+<div id="adminList"></div>
+<button onclick="logoutAdmin()" style="width:100%;padding:10px;border:none;background:none;color:#ef4444;font-weight:700;cursor:pointer;margin-top:8px">Keluar Admin</button>
+</div></div></div>
+<footer><b style="color:#0369a1">PRIMA JAYA VAPE</b><br>Jakarta Utara • Order via WhatsApp • Antar / Jemput<br>⚠️ Khusus 21+</footer>
+<a class="float" href="https://wa.me/62895405531847">💬 Chat WA</a>
+<script>
+let WA="62895405531847";
+let PIN=localStorage.getItem('pjv_pin')||'1234';
+let defaultProducts=[
+{nama:"POD X PRO DEVICE",sku:"PJV-POD-001",harga:250000,stok:12,kat:"Pod",varian:["Hitam","Putih","Biru"],foto:"💨",desc:"Pod paling laris."},
+{nama:"LIQUID SALTNIC GRAPE ICE 30ML",sku:"PJV-LIQ-001",harga:95000,stok:20,kat:"Liquid",varian:["Ice 30ml","Non Ice 30ml"],foto:"🍇",desc:"Dingin, manis, nampol."},
+{nama:"LIQUID FREEBASE MANGGA ICE 60ML",sku:"PJV-LIQ-002",harga:135000,stok:8,kat:"Liquid",varian:["Ice 60ml","Non Ice 60ml"],foto:"🥭",desc:"Untuk Mod / AIO."},
+{nama:"MOD DUAL 200W",sku:"PJV-MOD-001",harga:650000,stok:5,kat:"Mod",varian:["Hitam","Silver"],foto:"🔥",desc:"Power besar, cloud tebal."},
+{nama:"KOIL 0.8 OHM (3PCS)",sku:"PJV-KOI-001",harga:35000,stok:30,kat:"Koil",varian:["0.8 Ohm","0.6 Ohm"],foto:"🌀",desc:"Ready semua merk."},
+{nama:"CARTRIDGE 0.6 OHM",sku:"PJV-KOI-002",harga:45000,stok:25,kat:"Koil",varian:["0.6 Ohm","0.8 Ohm"],foto:"💧",desc:"Original, segel."}
+];
+let products=JSON.parse(localStorage.getItem('pjv_products')||'null')||defaultProducts;
+let curCat='Semua',curIdx=0,curMetode='DIANTAR';
+function toggleMenu(o){document.getElementById('drawer').classList.toggle('open',o);document.getElementById('overlay').classList.toggle('show',o)}
+function filterCat(c,el){curCat=c;if(el){document.querySelectorAll('.filter button').forEach(b=>b.classList.remove('on'));el.classList.add('on')}render()}
+function render(){let list=document.getElementById('list');let filt=products.filter(p=>curCat==='Semua'||p.kat===curCat);document.getElementById('jml').innerText=filt.length+' Produk';list.innerHTML=filt.map(p=>{let idx=products.indexOf(p);let foto=p.foto.startsWith('http')?`<img src="${p.foto}" style="width:100%;height:100%;object-fit:cover">`:p.foto;return `<div class="card glass"><div class="card-img">${foto}<b>${p.kat}</b><span class="stock-badge ${p.stok>0?'ok':'habis'}">${p.stok>0?'Stok: '+p.stok:'HABIS'}</span></div><div class="card-body"><h3>${p.nama}</h3><span class="sku">SKU: ${p.sku}</span><div class="cat">${p.desc}</div><div style="font-size:11px;color:#64748b">Varian: ${p.varian.join(' • ')}</div><div class="price">Rp ${Number(p.harga).toLocaleString('id-ID')}</div><button class="btn-order" ${p.stok<=0?'disabled style="opacity:.5"':''} onclick="openOrder(${idx})">${p.stok>0?'🛒 PESAN INI':'STOK HABIS'}</button></div></div>`}).join('');renderAdminList()}
+function openOrder(i){curIdx=i;let p=products[i];document.getElementById('orderTitle').innerText=p.nama;document.getElementById('orderSKU').innerText='SKU: '+p.sku+' • Rp '+Number(p.harga).toLocaleString('id-ID');document.getElementById('oVarian').innerHTML=p.varian.map(v=>`<option>${v}</option>`).join('');document.getElementById('resiBox').style.display='none';document.getElementById('orderModal').classList.add('show')}
+function closeModal(id){document.getElementById(id).classList.remove('show')}
+function setMetode(m,el){curMetode=m;document.querySelectorAll('.opt button').forEach(b=>b.classList.remove('on'));el.classList.add('on');document.getElementById('alamatBox').style.display=m==='DIANTAR'?'block':'none'}
+function buatResi(){let p=products[curIdx];let nama=document.getElementById('oNama').value||'Customer';let qty=Number(document.getElementById('oQty').value||1);let varian=document.getElementById('oVarian').value;let alamat=document.getElementById('oAlamat').value||'-';let note=document.getElementById('oNote').value||'-';let total=p.harga*qty;let resi='PJV-'+new Date().toISOString().slice(0,10).replace(/-/g,'')+'-'+String(Math.floor(Math.random()*900)+100);let teks=`--- PRIMA JAYA VAPE - PESANAN BARU ---\nNo. Resi: ${resi}\nNama: ${nama}\nProduk: ${p.nama}\nSKU: ${p.sku}\nVarian: ${varian}\nJumlah: ${qty}x\nTotal: Rp ${total.toLocaleString('id-ID')}\nMetode: ${curMetode}${curMetode==='DIANTAR'?' ke '+alamat:' - Jemput di Toko'}\nCatatan: ${note}`;document.getElementById('resiText').innerText=teks;document.getElementById('resiWA').href=`https://wa.me/${WA}?text=${encodeURIComponent(teks)}`;document.getElementById('resiBox').style.display='block'}
+function openAdmin(){toggleMenu(false);document.getElementById('adminModal').classList.add('show')}
+function loginAdmin(){if(document.getElementById('pinInput').value===PIN){document.getElementById('adminLogin').style.display='none';document.getElementById('adminPanel').style.display='block';document.getElementById('pinShow').innerText=PIN;renderAdminList()}else{alert('PIN salah bos!')}}
+function gantiPIN(){let baru=document.getElementById('pinBaru').value;if(!baru||baru.length<4){alert('PIN minimal 4 karakter!');return}if(!confirm('Ganti PIN jadi '+baru+' ?'))return;PIN=baru;localStorage.setItem('pjv_pin',PIN);document.getElementById('pinShow').innerText=PIN;document.getElementById('pinBaru').value='';alert('PIN berhasil diganti jadi '+PIN)}
+function logoutAdmin(){document.getElementById('adminLogin').style.display='block';document.getElementById('adminPanel').style.display='none'}
+function saveToko(){WA=document.getElementById('aWA').value||WA;localStorage.setItem('pjv_wa',WA);alert('Pengaturan toko disimpan!')}
+function tambahProduk(){let nama=document.getElementById('pNama').value;let sku=document.getElementById('pSKU').value;let harga=Number(document.getElementById('pHarga').value);if(!nama||!sku||!harga){alert('Isi Nama, SKU, Harga dulu!');return}products.unshift({nama,sku,harga,stok:Number(document.getElementById('pStok').value||0),kat:document.getElementById('pKat').value,varian:(document.getElementById('pVarian').value||'Standar').split(',').map(s=>s.trim()),foto:document.getElementById('pFoto').value||'💨',desc:document.getElementById('pDesc').value||''});localStorage.setItem('pjv_products',JSON.stringify(products));render();alert('Produk ditambah!')}
+function renderAdminList(){let el=document.getElementById('adminList');if(!el)return;el.innerHTML=products.map((p,i)=>`<div class="admin-row"><b>${p.nama}</b> <span style="font-size:11px;color:#0369a1">${p.sku}</span><br><span style="font-size:12px">Rp ${Number(p.harga).toLocaleString('id-ID')} • Stok: <input id="stok${i}" type="number" value="${p.stok}" style="width:70px;padding:6px;display:inline-block;margin:0"></span><br><button style="background:#0ea5e9;color:#fff;padding:8px 10px;border-radius:10px;border:none" onclick="updateStok(${i})">💾 Update Stok</button> <button style="background:#fee2e2;color:#991b1b;padding:8px 10px;border-radius:10px;border:none" onclick="hapusProduk(${i})">🗑️ Hapus</button></div>`).join('')}
+function updateStok(i){products[i].stok=Number(document.getElementById('stok'+i).value);localStorage.setItem('pjv_products',JSON.stringify(products));render();alert('Stok '+products[i].sku+' jadi '+products[i].stok)}
+function hapusProduk(i){if(!confirm('Hapus '+products[i].nama+'?'))return;products.splice(i,1);localStorage.setItem('pjv_products',JSON.stringify(products));render()}
+function showInfo(){toggleMenu(false);alert('PRIMA JAYA VAPE\nJakarta Utara\nBuka 09.00 - 22.00 WIB\nWA: 0895-4055-31847')}
+render();
+</script>
+</body>
+</html>
